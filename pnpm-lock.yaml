@@ -45,12 +45,12 @@ packages:
     resolution: {integrity: sha512-pC/HCNB1loXYCLB9S7FDieWKJiXH8LJTUGFvVAm+7hWUKBjL07EcvVITNH9KlXdS/TTSbChZHZCYx/yag6LbRw==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/core@7.29.20':
-    resolution: {integrity: sha512-jtsdQMo4rwKb5Bejuwd/gcKTD5KXN+SlTb2mFLoF0zOaX6S7J6szGR7ikBN2ZTc/P7ThlJXl+hY0Ffwp07SE0A==}
+  '@babel/core@7.29.21':
+    resolution: {integrity: sha512-WD4kaNmOSQGaxkOK22xRSuTBuiMmzUkyikrdDB7chb6WGJjhK+WGoKDWzZYMP7cq7/NLKLhRILEjkS04CgDSxg==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/generator@7.29.20':
-    resolution: {integrity: sha512-CP+d9PAZ0DAhU0XitSac0Nv8867k1NdTyR1z/YLha+kKLpW+E7NPciCK4nvV7H7rebRxpiWPoawM6FFT/61Buw==}
+  '@babel/generator@7.29.21':
+    resolution: {integrity: sha512-XTvECOgxeSxxAn7QIbxC9yVz/FfQ1V3OTu/KXvPMT3oueG3BOHToGVlvRRt2FYV+dXiecxQ5Cc+MbcbQ8QKaBw==}
     engines: {node: '>=6.9.0'}
 
   '@babel/helper-compilation-targets@7.29.17':
@@ -87,8 +87,8 @@ packages:
     resolution: {integrity: sha512-4XQ2h72x+yjcaUL1YSrHhd/OOzR5AKC6eIVS1goz1/4oGAMzRAyAiHPUKzHPmia/HWVna43J4IC148e6jEMIUg==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/parser@7.29.20':
-    resolution: {integrity: sha512-hp/uLQa2Si2A8J2gOh0q6rWHuJq3krhqPS9NiTUKj4VNZrnvNd+Dicy+Ot0uJTVKc63XLZnny0Rg9KdUZLvHKQ==}
+  '@babel/parser@7.29.21':
+    resolution: {integrity: sha512-PBD4t1z/yythmTKxpfqMBzoILri96GfWiGk/oB9N6D9dRdX+8MRgv7SWuS2JKGMgqzPv8OmCRjQndxa0y9km7Q==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -2011,8 +2011,8 @@ packages:
     resolution: {integrity: sha512-M3NhsLbV1i6HuGzBUH8vXrtxOk+tWmzWKDMbAVSUp3Zsjm7ywFeuwrUXhmhQyRK1q5B5GGy7hcXPbj3bnfZg2g==}
     engines: {node: '>=6'}
 
-  electron-to-chromium@1.5.512:
-    resolution: {integrity: sha512-0dl47+f8BGjZse1z12oRD2YjM5aCVNc0XNyH9iTcE17cjQk3q5RMcvM5tdaplBsB7Ttpk2Rk4K0Jm6h8GmkeZw==}
+  electron-to-chromium@1.5.513:
+    resolution: {integrity: sha512-JVZ/CPo464h3W7kSoNzxEa4ddkBcHN+7g7Fb0TggXL/pWBDrAVqs01AH3eYrvUIsRxARl05Y2C42QYVVqFgYvA==}
 
   emoji-regex@8.0.0:
     resolution: {integrity: sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A==}
@@ -2632,8 +2632,8 @@ packages:
     resolution: {integrity: sha512-A32kRGjXtwQ+uSa3GrXiCl8HVFY0Jy6IiKFO7UjagAKSaOOrruxB2Qf/w7TP5QtNfB3uOiHTu3cjhp8k/C0PCg==}
     engines: {node: '>=16', pnpm: '>=8'}
 
-  node-releases@2.0.69:
-    resolution: {integrity: sha512-d5F42lBs2joQkGNrIMVwWvM9wfSqvU/a3Lg+1GJMbNhflgOE6riYjwjkfCyNzNpvblWPeLIUn5Z78Rx6mAGXBg==}
+  node-releases@2.0.70:
+    resolution: {integrity: sha512-y/7KPRPlbPTIQqq+nXYiP3FPcnKP/9jGrMDENgjy72T2S6XhtnSjry0wbQhi7h/CR5BuR5Q4gN7zURnq9BEWIA==}
     engines: {node: '>=18'}
 
   normalize-path@3.0.0:
@@ -3142,14 +3142,14 @@ snapshots:
 
   '@babel/compat-data@7.29.17': {}
 
-  '@babel/core@7.29.20(supports-color@7.2.0)':
+  '@babel/core@7.29.21(supports-color@7.2.0)':
     dependencies:
       '@babel/code-frame': 7.29.20
-      '@babel/generator': 7.29.20
+      '@babel/generator': 7.29.21
       '@babel/helper-compilation-targets': 7.29.17
-      '@babel/helper-module-transforms': 7.29.20(@babel/core@7.29.20(supports-color@7.2.0))(supports-color@7.2.0)
+      '@babel/helper-module-transforms': 7.29.20(@babel/core@7.29.21(supports-color@7.2.0))(supports-color@7.2.0)
       '@babel/helpers': 7.29.20
-      '@babel/parser': 7.29.20
+      '@babel/parser': 7.29.21
       '@babel/template': 7.29.17
       '@babel/traverse': 7.29.20(supports-color@7.2.0)
       '@babel/types': 7.29.20
@@ -3162,9 +3162,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@babel/generator@7.29.20':
+  '@babel/generator@7.29.21':
     dependencies:
-      '@babel/parser': 7.29.20
+      '@babel/parser': 7.29.21
       '@babel/types': 7.29.20
       '@jridgewell/gen-mapping': 0.3.13
       '@jridgewell/trace-mapping': 0.3.31
@@ -3187,9 +3187,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@babel/helper-module-transforms@7.29.20(@babel/core@7.29.20(supports-color@7.2.0))(supports-color@7.2.0)':
+  '@babel/helper-module-transforms@7.29.20(@babel/core@7.29.21(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
-      '@babel/core': 7.29.20(supports-color@7.2.0)
+      '@babel/core': 7.29.21(supports-color@7.2.0)
       '@babel/helper-module-imports': 7.29.17(supports-color@7.2.0)
       '@babel/helper-validator-identifier': 7.29.20
       '@babel/traverse': 7.29.20(supports-color@7.2.0)
@@ -3207,7 +3207,7 @@ snapshots:
       '@babel/template': 7.29.17
       '@babel/types': 7.29.20
 
-  '@babel/parser@7.29.20':
+  '@babel/parser@7.29.21':
     dependencies:
       '@babel/types': 7.29.20
 
@@ -3216,15 +3216,15 @@ snapshots:
   '@babel/template@7.29.17':
     dependencies:
       '@babel/code-frame': 7.29.20
-      '@babel/parser': 7.29.20
+      '@babel/parser': 7.29.21
       '@babel/types': 7.29.20
 
   '@babel/traverse@7.29.20(supports-color@7.2.0)':
     dependencies:
       '@babel/code-frame': 7.29.20
-      '@babel/generator': 7.29.20
+      '@babel/generator': 7.29.21
       '@babel/helper-globals': 7.29.17
-      '@babel/parser': 7.29.20
+      '@babel/parser': 7.29.21
       '@babel/template': 7.29.17
       '@babel/types': 7.29.20
       debug: 4.4.3(supports-color@7.2.0)
@@ -4626,54 +4626,54 @@ snapshots:
 
   '@sindresorhus/is@7.2.0': {}
 
-  '@svgr/babel-plugin-add-jsx-attribute@6.5.1(@babel/core@7.29.20(supports-color@7.2.0))':
+  '@svgr/babel-plugin-add-jsx-attribute@6.5.1(@babel/core@7.29.21(supports-color@7.2.0))':
     dependencies:
-      '@babel/core': 7.29.20(supports-color@7.2.0)
+      '@babel/core': 7.29.21(supports-color@7.2.0)
 
-  '@svgr/babel-plugin-remove-jsx-attribute@8.0.0(@babel/core@7.29.20(supports-color@7.2.0))':
+  '@svgr/babel-plugin-remove-jsx-attribute@8.0.0(@babel/core@7.29.21(supports-color@7.2.0))':
     dependencies:
-      '@babel/core': 7.29.20(supports-color@7.2.0)
+      '@babel/core': 7.29.21(supports-color@7.2.0)
 
-  '@svgr/babel-plugin-remove-jsx-empty-expression@8.0.0(@babel/core@7.29.20(supports-color@7.2.0))':
+  '@svgr/babel-plugin-remove-jsx-empty-expression@8.0.0(@babel/core@7.29.21(supports-color@7.2.0))':
     dependencies:
-      '@babel/core': 7.29.20(supports-color@7.2.0)
+      '@babel/core': 7.29.21(supports-color@7.2.0)
 
-  '@svgr/babel-plugin-replace-jsx-attribute-value@6.5.1(@babel/core@7.29.20(supports-color@7.2.0))':
+  '@svgr/babel-plugin-replace-jsx-attribute-value@6.5.1(@babel/core@7.29.21(supports-color@7.2.0))':
     dependencies:
-      '@babel/core': 7.29.20(supports-color@7.2.0)
+      '@babel/core': 7.29.21(supports-color@7.2.0)
 
-  '@svgr/babel-plugin-svg-dynamic-title@6.5.1(@babel/core@7.29.20(supports-color@7.2.0))':
+  '@svgr/babel-plugin-svg-dynamic-title@6.5.1(@babel/core@7.29.21(supports-color@7.2.0))':
     dependencies:
-      '@babel/core': 7.29.20(supports-color@7.2.0)
+      '@babel/core': 7.29.21(supports-color@7.2.0)
 
-  '@svgr/babel-plugin-svg-em-dimensions@6.5.1(@babel/core@7.29.20(supports-color@7.2.0))':
+  '@svgr/babel-plugin-svg-em-dimensions@6.5.1(@babel/core@7.29.21(supports-color@7.2.0))':
     dependencies:
-      '@babel/core': 7.29.20(supports-color@7.2.0)
+      '@babel/core': 7.29.21(supports-color@7.2.0)
 
-  '@svgr/babel-plugin-transform-react-native-svg@6.5.1(@babel/core@7.29.20(supports-color@7.2.0))':
+  '@svgr/babel-plugin-transform-react-native-svg@6.5.1(@babel/core@7.29.21(supports-color@7.2.0))':
     dependencies:
-      '@babel/core': 7.29.20(supports-color@7.2.0)
+      '@babel/core': 7.29.21(supports-color@7.2.0)
 
-  '@svgr/babel-plugin-transform-svg-component@6.5.1(@babel/core@7.29.20(supports-color@7.2.0))':
+  '@svgr/babel-plugin-transform-svg-component@6.5.1(@babel/core@7.29.21(supports-color@7.2.0))':
     dependencies:
-      '@babel/core': 7.29.20(supports-color@7.2.0)
+      '@babel/core': 7.29.21(supports-color@7.2.0)
 
-  '@svgr/babel-preset@6.5.1(@babel/core@7.29.20(supports-color@7.2.0))':
+  '@svgr/babel-preset@6.5.1(@babel/core@7.29.21(supports-color@7.2.0))':
     dependencies:
-      '@babel/core': 7.29.20(supports-color@7.2.0)
-      '@svgr/babel-plugin-add-jsx-attribute': 6.5.1(@babel/core@7.29.20(supports-color@7.2.0))
-      '@svgr/babel-plugin-remove-jsx-attribute': 8.0.0(@babel/core@7.29.20(supports-color@7.2.0))
-      '@svgr/babel-plugin-remove-jsx-empty-expression': 8.0.0(@babel/core@7.29.20(supports-color@7.2.0))
-      '@svgr/babel-plugin-replace-jsx-attribute-value': 6.5.1(@babel/core@7.29.20(supports-color@7.2.0))
-      '@svgr/babel-plugin-svg-dynamic-title': 6.5.1(@babel/core@7.29.20(supports-color@7.2.0))
-      '@svgr/babel-plugin-svg-em-dimensions': 6.5.1(@babel/core@7.29.20(supports-color@7.2.0))
-      '@svgr/babel-plugin-transform-react-native-svg': 6.5.1(@babel/core@7.29.20(supports-color@7.2.0))
-      '@svgr/babel-plugin-transform-svg-component': 6.5.1(@babel/core@7.29.20(supports-color@7.2.0))
+      '@babel/core': 7.29.21(supports-color@7.2.0)
+      '@svgr/babel-plugin-add-jsx-attribute': 6.5.1(@babel/core@7.29.21(supports-color@7.2.0))
+      '@svgr/babel-plugin-remove-jsx-attribute': 8.0.0(@babel/core@7.29.21(supports-color@7.2.0))
+      '@svgr/babel-plugin-remove-jsx-empty-expression': 8.0.0(@babel/core@7.29.21(supports-color@7.2.0))
+      '@svgr/babel-plugin-replace-jsx-attribute-value': 6.5.1(@babel/core@7.29.21(supports-color@7.2.0))
+      '@svgr/babel-plugin-svg-dynamic-title': 6.5.1(@babel/core@7.29.21(supports-color@7.2.0))
+      '@svgr/babel-plugin-svg-em-dimensions': 6.5.1(@babel/core@7.29.21(supports-color@7.2.0))
+      '@svgr/babel-plugin-transform-react-native-svg': 6.5.1(@babel/core@7.29.21(supports-color@7.2.0))
+      '@svgr/babel-plugin-transform-svg-component': 6.5.1(@babel/core@7.29.21(supports-color@7.2.0))
 
   '@svgr/core@6.5.1(supports-color@7.2.0)':
     dependencies:
-      '@babel/core': 7.29.20(supports-color@7.2.0)
-      '@svgr/babel-preset': 6.5.1(@babel/core@7.29.20(supports-color@7.2.0))
+      '@babel/core': 7.29.21(supports-color@7.2.0)
+      '@svgr/babel-preset': 6.5.1(@babel/core@7.29.21(supports-color@7.2.0))
       '@svgr/plugin-jsx': 6.5.1(@svgr/core@6.5.1(supports-color@7.2.0))(supports-color@7.2.0)
       camelcase: 6.3.0
       cosmiconfig: 7.1.0
@@ -4687,8 +4687,8 @@ snapshots:
 
   '@svgr/plugin-jsx@6.5.1(@svgr/core@6.5.1(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
-      '@babel/core': 7.29.20(supports-color@7.2.0)
-      '@svgr/babel-preset': 6.5.1(@babel/core@7.29.20(supports-color@7.2.0))
+      '@babel/core': 7.29.21(supports-color@7.2.0)
+      '@svgr/babel-preset': 6.5.1(@babel/core@7.29.21(supports-color@7.2.0))
       '@svgr/core': 6.5.1(supports-color@7.2.0)
       '@svgr/hast-util-to-babel-ast': 6.5.1
       svg-parser: 2.1.0
@@ -4905,7 +4905,7 @@ snapshots:
 
   '@vue/compiler-core@3.3.4':
     dependencies:
-      '@babel/parser': 7.29.20
+      '@babel/parser': 7.29.21
       '@vue/shared': 3.3.4
       estree-walker: 2.0.2
       source-map-js: 1.3.0
@@ -4917,7 +4917,7 @@ snapshots:
 
   '@vue/compiler-sfc@3.3.4':
     dependencies:
-      '@babel/parser': 7.29.20
+      '@babel/parser': 7.29.21
       '@vue/compiler-core': 3.3.4
       '@vue/compiler-dom': 3.3.4
       '@vue/compiler-ssr': 3.3.4
@@ -4935,7 +4935,7 @@ snapshots:
 
   '@vue/reactivity-transform@3.3.4':
     dependencies:
-      '@babel/parser': 7.29.20
+      '@babel/parser': 7.29.21
       '@vue/compiler-core': 3.3.4
       '@vue/shared': 3.3.4
       estree-walker: 2.0.2
@@ -5014,16 +5014,16 @@ snapshots:
   browserslist@4.22.1:
     dependencies:
       caniuse-lite: 1.0.30001835
-      electron-to-chromium: 1.5.512
-      node-releases: 2.0.69
+      electron-to-chromium: 1.5.513
+      node-releases: 2.0.70
       update-browserslist-db: 1.4.0(browserslist@4.22.1)
 
   browserslist@4.29.6:
     dependencies:
       baseline-browser-mapping: 2.11.45
       caniuse-lite: 1.0.30001835
-      electron-to-chromium: 1.5.512
-      node-releases: 2.0.69
+      electron-to-chromium: 1.5.513
+      node-releases: 2.0.70
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
   buffer@6.0.3:
@@ -5252,7 +5252,7 @@ snapshots:
 
   dotenv@7.0.0: {}
 
-  electron-to-chromium@1.5.512: {}
+  electron-to-chromium@1.5.513: {}
 
   emoji-regex@8.0.0: {}
 
@@ -5823,7 +5823,7 @@ snapshots:
 
   node-object-hash@3.1.1: {}
 
-  node-releases@2.0.69: {}
+  node-releases@2.0.70: {}
 
   normalize-path@3.0.0: {}
 
