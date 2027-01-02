@@ -67,7 +67,7 @@ export function Footer() {
 
       <div className="border-t border-[#1a1a1a]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#666666]">
-          <p>© {SITE.author}. Not affiliated with Gizmo AI.</p>
+          <p>© 2027 {SITE.author}. Not affiliated with Gizmo AI.</p>
           <p>v{SITE.version}</p>
         </div>
       </div>
