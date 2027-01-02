@@ -1,4 +1,4 @@
-Copyright (c) 2026 Alexey Fedorov. All Rights Reserved.
+Copyright (c) 2026-2027 Alexey Fedorov. All Rights Reserved.
 
 TERMS AND CONDITIONS
 
